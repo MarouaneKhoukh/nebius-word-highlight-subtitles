@@ -1,0 +1,8 @@
+1
+00:00:00,300 --> 00:00:01,900
+Connect your coding agent.
+
+2
+00:00:01,900 --> 00:00:04,200
+Run the notebook
+on a cloud GPU.
