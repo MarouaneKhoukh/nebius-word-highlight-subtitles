@@ -21,13 +21,16 @@ Paste this into your coding agent from the project where you edit videos. For a 
 ```text
 Install the nebius-word-highlight-subtitles Agent Skill for this project from
 https://github.com/MarouaneKhoukh/nebius-word-highlight-subtitles.
-If the repository is already checked out or I attached an extracted copy, use that.
+Use the current folder if it is this repository, or use an extracted copy I
+attached. In a fresh project, clone the public GitHub repository to a temporary folder.
 Use your project’s skill location (.agents/skills/ for Codex). Copy SKILL.md,
-assets/, references/, and scripts/ into a folder named nebius-word-highlight-subtitles.
-Set up the renderer with the requirements.txt from the source repo, check that
-FFmpeg can encode ProRes 4444, then run the bundled example to verify installation.
-If your agent cannot install skills, keep the full kit together and read SKILL.md
-and references/style-guide.md when I ask to use it.
+requirements.txt, assets/, references/, and scripts/ into a folder named
+nebius-word-highlight-subtitles. If writing to the skill folder needs approval,
+request it for that step. If skill installation isn't available, keep the kit in
+a regular project folder and read SKILL.md when I ask to use it.
+Install the dependencies in a project-local Python environment and check that
+FFmpeg can encode ProRes 4444. Render the bundled example with its word timing
+JSON from the installed copy, then tell me where to find the subtitle track.
 ```
 
 Once it’s set up, you can say “Use the Nebius subtitle style on this video. Make it all caps and match the video’s resolution and frame rate.”
