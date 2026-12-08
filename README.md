@@ -2,7 +2,17 @@
 
 Add animated subtitles that keep the full phrase visible on a dark rounded card and highlight each spoken word in lime. The kit includes a transparent video renderer, the reference font, and a guide for editing by hand.
 
-[Sentence-case preview](assets/Subtitle-style-preview.mp4) · [ALL CAPS preview](assets/Subtitle-style-preview-all-caps.mp4) · [Style guide](references/style-guide.md)
+## Previews
+
+### Sentence case
+
+https://github.com/user-attachments/assets/410407da-73a7-4f65-942e-bbe5cf0083ff
+
+### ALL CAPS
+
+https://github.com/user-attachments/assets/9b69b9e6-94f5-487b-9feb-1011043bb8c4
+
+[Style guide](references/style-guide.md)
 
 ## Install with one prompt
 
