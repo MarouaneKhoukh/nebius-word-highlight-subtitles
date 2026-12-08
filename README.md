@@ -1,6 +1,6 @@
 # Nebius word-highlight subtitles
 
-Recreate the subtitles from the square [OpenCode demo on LinkedIn](https://www.linkedin.com/posts/marouanekhoukh_you-can-now-connect-your-coding-agent-to-activity-7535641368572981248-Aury), where OpenCode connects to Nebius AI Cloud and starts a Jupyter notebook on an NVIDIA H200. The full phrase stays visible and a lime highlight follows the spoken word. The kit includes a transparent video renderer, the reference font, and a guide for editing by hand.
+Add animated subtitles that keep the full phrase visible on a dark rounded card and highlight each spoken word in lime. The kit includes a transparent video renderer, the reference font, and a guide for editing by hand.
 
 [Sentence-case preview](assets/Subtitle-style-preview.mp4) · [ALL CAPS preview](assets/Subtitle-style-preview-all-caps.mp4) · [Style guide](references/style-guide.md)
 
